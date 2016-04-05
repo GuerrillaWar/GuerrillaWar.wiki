@@ -1,14 +1,14 @@
 ## Setup
-* A board of the world divided in 15 regions. With a strenght and annoyed level of 0.
+* A board of the world divided in 15 regions. With a strenght and response level of 0.
 * Advent starts with 80 strenght tokens that can be divided among the regions or kept in a global pool.
 * The resistance starts with 20 strenght tokens that can be divded among the regions
 
 ##Rules
 
 ### Advent
-* Can take actions with a rate defined by the annoyed level, strenght defined by the annoyed level and a maximum strenght defined by the strenght in the region
+* Can take actions with a rate defined by the response level, strenght defined by the response level and a maximum strenght defined by the strenght in the region
 * Can use strenght tokens from the global pool to fund the Avatar project at a rate of 1 per months per facilities
-* Can move Strenght tokens around following certain rules using the annoyed level [to be desined]
+* Can move Strenght tokens around following certain rules using the response level [to be desined]
 * Will generate strenght tokens at a certain rate per months
 
 ### The Resistance
@@ -16,3 +16,4 @@
 * Can only get more strenght tokens by raiding Advent supplies (facilities, depots, lines)
 
 ### XCOM
+* Can attack Advent/Avatar facilities that they discovered
