@@ -17,7 +17,7 @@
 * Trade partner (strengthen them in some cases)
 
 ## Advent (Neutral/Aggressive)
-* Has a readyness value representing how big and hard they go. They have a global pool they can distribute in the local pools which then determines how much resources they get in that region.
+* Has a readiness value representing how big and hard they go. They have a global pool they can distribute in the local pools which then determines how much resources they get in that region.
 * Has an "Annoyed value". This will keep the game dynamic by having Advent react more often and harder the more actions XCOM takes while still being limited by the readyness.
 * They supply the Avatar project.
 * Counter/Hunter down XCOM and The Resistance.
@@ -42,14 +42,14 @@ Should probably break down the objectives before the actions or these would be i
 * Prevent supplies from reaching it, possibly on a supply line.
 * Destroy supplies in a facility or anything linked with Avatar.
 
-## Stopping Advent (affecting their Readyness level)
+## Stopping Advent (affecting their Readiness level)
 * Destroy/steal their supplies
 * Divert their attention (By XCOM or The Resistance)
 * Incite revolts, rally the population, shape their opinion on Advent
 * Some kind of terrorist acts? Although i have a hard time seeing how this may help
 * Destroy soldiers creation facilities, mind control devices? and other big assets
 
-## Helping the Resistance (affecting their Strenght level)
+## Helping the Resistance (affecting their Strength level)
 * Give/Trade supplies and other resources
 * Train them by leaving your operatives on teaching duty (Really love that idea! Soldiers now become a new kind of currency)
 * Run missions that helps them specificaly
