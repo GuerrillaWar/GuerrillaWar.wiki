@@ -16,4 +16,6 @@
 * Can only get more strenght tokens by raiding Advent supplies (facilities, depots, lines)
 
 ### XCOM
-* Can attack Advent/Avatar facilities that they discovered
+* Any missions has potential resources they could steal
+* Scan for missions (catching transmissions or something)
+* Can act against any Advent/Avatar assets that are known (from scanning or resistance intel)
