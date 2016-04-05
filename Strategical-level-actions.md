@@ -1,6 +1,6 @@
 ## Stopping the Avatar Project
 * Destroy facilities
-* Destroy steal information? Seems kind of impossible to steal information they don't have a backup of
+* Destroy/steal information? Seems kind of impossible to steal information they wouldn't have a backup of
 * Prevent supplies from reaching it, possibly on a supply line.
 * Destroy supplies in a facility or anything linked with Avatar.
 
