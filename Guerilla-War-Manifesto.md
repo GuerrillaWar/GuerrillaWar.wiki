@@ -22,3 +22,10 @@
 * They supply the Avatar project.
 * Counter/Hunter down XCOM and The Resistance.
 * Not really influenced by research time since they probably already have most of their units already there, they just need the supplies.
+
+## Rewards
+* Represented by Supplies, Scientists, Engineers, Items, Schematics, ...
+* Given/Traded by The Resistance (Depends on efficiency of XCOM?)
+* Traded in the Black Market
+* Found in random Events
+* Stolen from Advent
