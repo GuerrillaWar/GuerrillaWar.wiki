@@ -34,6 +34,7 @@
 * Stolen from Advent
 
 # Strategical level actions
+Should probably break down the objectives before the actions or these would be in XCOM's goals?
 
 ## Stopping the Avatar Project
 * Destroy facilities
@@ -43,6 +44,7 @@
 
 ## Stopping Advent (affecting the Readyness level)
 * Destroy/steal their supplies
-* 
+* Divert their attention (By XCOM or The Resistance)
+* Incite revolts, rally the population, shape their opinion on Advent
 
 ## Other types of actions?
