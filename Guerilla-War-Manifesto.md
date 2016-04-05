@@ -6,4 +6,11 @@
 * **Obvious rules** : The rules of the game must be obvious to the player otherwise it will feel random until they can somehow find out how it works.
 
 ***
- 
+
+# Actors
+
+## The Resistance (Neutral/Friendly)
+* Has a strength value that defines how trained and supplied to take actions they are.
+* Eyes and ears : They are the eyes and ears of XCOM, they are many and they can easely gather intel (not just the currency)
+* Guerilla actions : They could potentialy weaken Advent, gather supplies and divert Advent attention
+* Trade partner (strengthen them in some cases)
