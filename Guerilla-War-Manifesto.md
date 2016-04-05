@@ -38,7 +38,7 @@ Should probably break down the objectives before the actions or these would be i
 ## Design concepts
 * Distinct phases to the campaigns - create the resistance early, strengthen it in the middle, and project that power in the lategame (will have to discuss more about this one)
 * More strategy on the Geoscape - instead of every mission falling into your lap while you scan, you take a more proactive role in planning your operations and earning your rewards
-*Strategic gains to hold and defend - earn additional income from a haven, resources from a factory, train troops fro m a patrol base, etc. Fight off attacks on your strategic holdings or lose them.
+* Strategic gains to hold and defend - earn additional income from a haven, resources from a factory, train troops fro m a patrol base, etc. Fight off attacks on your strategic holdings or lose them.
 
 ## Stopping the Avatar Project
 * Destroy facilities
