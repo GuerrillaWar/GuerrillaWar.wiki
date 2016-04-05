@@ -10,7 +10,7 @@
 # Actors
 
 ## The Resistance (Neutral/Friendly)
-* Has a strength value that defines how trained and supplied to take actions they are.
+* Has a strength value that defines how trained and supplied to take actions they are. This is regional to force the player to move and prevent potential snowballing.
 * Eyes and ears : They are the eyes and ears of XCOM, they are many and they can easely gather intel (not just the currency)
 * Guerilla actions : They could potentialy weaken Advent, gather supplies and divert Advent attention
 * Supplied by XCOM and themselves.
