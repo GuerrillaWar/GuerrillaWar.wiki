@@ -21,10 +21,13 @@
 * Has an "Annoyed value". This will keep the game dynamic by having Advent react more often and harder the more actions XCOM takes while still being limited by the readyness.
 * They supply the Avatar project.
 * Counter/Hunter down XCOM and The Resistance.
-* Not really influenced by research time since they probably already have most of their units already there, they just need the supplies.
+* Not really influenced by researches since they probably already have most of their units already there, they just need the supplies.
 
 ## XCOM
-* The player? [Maybe define the goal of the player as Himself and as XCOM]
+* Wants to get rid of Advent
+* Wants to stop the Avatar project
+* Get stronger by gathering supplies, researching, building items or stealing all of those!
+* Strenghten The Resistance
 
 ## Rewards
 * Represented by Supplies, Scientists, Engineers, Items, Schematics, ...
@@ -34,7 +37,6 @@
 * Stolen from Advent
 
 # Strategical level
-Should probably break down the objectives before the actions or these would be in XCOM's goals?
 ## Design concepts
 * Distinct phases to the campaigns - create the resistance early, strengthen it in the middle, and project that power in the lategame (will have to discuss more about this one)
 * More strategy on the Geoscape - instead of every mission falling into your lap while you scan, you take a more proactive role in planning your operations and earning your rewards
