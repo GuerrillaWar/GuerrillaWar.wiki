@@ -13,4 +13,12 @@
 * Has a strength value that defines how trained and supplied to take actions they are.
 * Eyes and ears : They are the eyes and ears of XCOM, they are many and they can easely gather intel (not just the currency)
 * Guerilla actions : They could potentialy weaken Advent, gather supplies and divert Advent attention
+* Supplied by XCOM and themselves.
 * Trade partner (strengthen them in some cases)
+
+## Advent (Neutral/Aggressive)
+* Has a readyness value representing how big and hard they go. They have a global pool they can distribute in the local pools which then determines how much resources they get in that region.
+* Has an "Annoyed value". This will keep the game dynamic by having Advent react more often and harder the more actions XCOM takes while still being limited by the readyness.
+* They supply the Avatar project.
+* Counter/Hunter down XCOM and The Resistance.
+* Not really influenced by research time since they probably already have most of their units already there, they just need the supplies.
