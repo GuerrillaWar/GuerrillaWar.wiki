@@ -23,9 +23,20 @@
 * Counter/Hunter down XCOM and The Resistance.
 * Not really influenced by research time since they probably already have most of their units already there, they just need the supplies.
 
+## XCOM
+* The player? [Maybe define the goal of the player as Himself and as XCOM]
+
 ## Rewards
 * Represented by Supplies, Scientists, Engineers, Items, Schematics, ...
 * Given/Traded by The Resistance (Depends on efficiency of XCOM?)
 * Traded in the Black Market
 * Found in random Events
 * Stolen from Advent
+
+# Strategical level actions
+
+## Stopping the Avatar Project
+* Destroy Facilities
+* Destroy
+
+## Other types of actions?
