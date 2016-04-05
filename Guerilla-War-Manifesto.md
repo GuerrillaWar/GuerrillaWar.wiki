@@ -42,9 +42,17 @@ Should probably break down the objectives before the actions or these would be i
 * Prevent supplies from reaching it, possibly on a supply line.
 * Destroy supplies in a facility or anything linked with Avatar.
 
-## Stopping Advent (affecting the Readyness level)
+## Stopping Advent (affecting their Readyness level)
 * Destroy/steal their supplies
 * Divert their attention (By XCOM or The Resistance)
 * Incite revolts, rally the population, shape their opinion on Advent
+* Some kind of terrorist acts? Although i have a hard time seeing how this may help
+* Destroy soldiers creation facilities, mind control devices? and other big assets
+
+## Helping the Resistance (affecting their Strenght level)
+* Give/Trade supplies and other resources
+* Train them by leaving your operatives on teaching duty (Really love that idea! Soldiers now become a new kind of currency)
+* Run missions that helps them specificaly
+* Defend them
 
 ## Other types of actions?
