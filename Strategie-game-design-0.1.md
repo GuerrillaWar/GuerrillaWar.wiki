@@ -7,6 +7,8 @@
 
 ## Advent
 
+**Number of actions per turn: 1 per region**
+
 ### Special Rules
 * **Well established:** Will generate strenght tokens at a rate of 15 per months. (would like to find a dynamic idea for that)
 
@@ -17,21 +19,28 @@
 
 * {Possibly do some researches?}
 
-## Avatar
+## Avatar (Controlled by Advent)
 
 ### Actions
 * Spend up to 2 Strenght tokens per facilities per months to progress the project by 1. The tokens had to be there for a whole month.
 
-
 ## The Resistance
+**Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything**
+**Number of actions per turn: Guerrilla action 1 per region and 1 Intel action**
 
 ### Special Rules
 * **Eyes and ears:**All actions taken by Advent may be noticed by the resistance. Make a Strenght Level roll + certain bonuses for being on the lookout or having infiltrated agents for each action Advent takes. Succeeding in this will give a Strenght Level bonus to The Resistance against this action.
 
 ### Actions
-* Taking actions against Advent : First make a Strenght Level roll + or - certain modifiers for hard the action is. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
+* Guerrilla action against Advent : First make a Strenght Level roll + or - certain modifiers for hard the action is. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
+
+* Intel action against Advent : Declare what type of Intel action you intend on taking in some way that Advent dosen't know it. Certain actions will only trigger with **Eyes and ears** when Advent acts. 
 
 ## XCOM
+
+**Number of actions per turn: 2**
+### Special rules
+* Can only talk to the resistance where the region is contacted [How do we make contact?]
 
 ### Actions
 * May send operatives to train The Resistance
