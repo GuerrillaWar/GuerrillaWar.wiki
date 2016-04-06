@@ -12,7 +12,7 @@
 * Tactical missions involving XCOM could be played in a dev build of XCOM2 where we generate a mission according to our needs.
 
 ## General
-* When a roll is made, use the designed stat and roll a dice. Stat - Dice_Result = success rate.
+* When a roll is made, use the designed stat and roll a dice. Stat + Modifier - Dice_Result = success rate.
 
 ## Advent
 
