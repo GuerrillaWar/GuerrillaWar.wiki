@@ -25,16 +25,16 @@
 * Spend up to 2 Strenght tokens per facilities per months to progress the project by 1. The tokens had to be there for a whole month.
 
 ## The Resistance
-**Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything**
+**Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything. Maybe not with Eyes and ears**
 **Number of actions per turn: Guerrilla action 1 per region and 1 Intel action**
 
 ### Special Rules
-* **Eyes and ears:**All actions taken by Advent may be noticed by the resistance. Make a Strenght Level roll + certain bonuses for being on the lookout or having infiltrated agents for each action Advent takes. Succeeding in this will give a Strenght Level bonus to The Resistance against this action.
+* **Eyes and ears:** All actions taken by Advent may be noticed by the resistance. For each action Advent takes, make a Strenght Level roll with modifiers (Mostly bonuses if they were actively infiltrating Advent) to determine the success rate. The success rate will be added to the Strenght Level of The Resistance against this action.
 
 ### Actions
-* Guerrilla action against Advent : First make a Strenght Level roll + or - certain modifiers for hard the action is. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
+* Guerrilla action against Advent : First make a Strenght Level roll with modifiers to dertermine the success rate. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
 
-* Intel action against Advent : Declare what type of Intel action you intend on taking in some way that Advent dosen't know it. Certain actions will only trigger with **Eyes and ears** when Advent acts. 
+* Intel action against Advent : Declare what type of Intel action you intend on taking in some way that Advent dosen't know it. Certain actions will only trigger with **Eyes and ears** when Advent acts. Make a Strenght Level roll with modifiers to determine the success rate.
 
 ## XCOM
 
