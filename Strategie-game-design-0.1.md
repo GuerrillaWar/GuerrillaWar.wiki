@@ -5,6 +5,14 @@
 
 #Rules
 
+## Game flow
+* The game starts with The Resistance taking the first turn. XCOM take any action during this turn, it's the only time they can. Advent takes the second turn.
+* A GM narrates the actions and assigns modifiers to actions.
+* Tactical missions involving XCOM could be played in a dev build of XCOM2 where we generate a mission according to our needs.
+
+## General
+* When a roll is made, use the designed stat and roll a dice. Stat - Dice_Result = success rate.
+
 ## Advent
 
 **Number of actions per turn: 1 per region**
