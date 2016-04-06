@@ -23,7 +23,7 @@
 # Taking Actions
 
 ## Avatar
-*Spend up to 2 Strenght tokens per facilities per months to progress the project by 1.
+* Spend up to 2 Strenght tokens per facilities per months to progress the project by 1.
 
 ## Advent
 * Taking actions against XCOM or The Resistance : First make a Response Level roll. If it succeeds, Advent may take a military action. Make a Strenght Level roll against The Resistance or XCOM and + or - certain modifiers for how hard the action is. If it succeeds, a mission will appear for XCOM to counter.
@@ -33,8 +33,12 @@
 * {Possibly do some researches?}
 
 ## The Resistance
-* Taking actions against Advent : First make a Strenght Level roll + or - certain modifiers for hard the action is. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources.
+* Taking actions against Advent : First make a Strenght Level roll + or - certain modifiers for hard the action is. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
 
 * All actions taken by Advent may be noticed by the resistance. Make a Strenght Level roll + certain bonuses for being on the lookout or having infiltrated agents for each action Advent takes. Succeeding in this will give a Strenght Level bonus to The Resistance against this action.
 
 ## XCOM
+* May send operatives to train The Resistance
+* May send operatives undercover to gather intel, serve as a canary, etc ...
+* May make only one of the following actions at a time : Scan for intel, Take a Guerrilla Action
+* Taking a Guerrilla action will always increase the Response Level of the region where the action takes place
