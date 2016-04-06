@@ -36,6 +36,7 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 
 ## The Resistance
 **Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything. Maybe not with Eyes and ears**
+
 **Number of actions per turn: Guerrilla action 1 per region and 1 Intel action**
 
 ### Special Rules
