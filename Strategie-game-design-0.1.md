@@ -6,19 +6,7 @@
 #Rules
 
 ## Advent
-* Can take actions with a rate defined by the response level, strenght defined by the response level and a maximum strenght defined by the strenght in the region
-* Can use strenght tokens from the global pool to fund the Avatar project at a rate of 1 per months per facilities
-* Can move Strenght tokens around following certain rules using the response level [to be desined]
-* Will generate strenght tokens at a certain rate per months
-
-## The Resistance
-* Can use strenght tokens to take actions against Advent and will lose the token if the action is countered
-* Can only get more strenght tokens by raiding Advent supplies (facilities, depots, lines)
-
-## XCOM
-* Any missions has potential resources they could steal
-* Scan for missions (catching transmissions or something)
-* Can act against any Advent/Avatar assets that are known (from scanning or resistance intel)
+* Will generate strenght tokens at a rate of 15 per months. (would like to find a dynamic idea for that)
 
 # Taking Actions
 
