@@ -6,6 +6,7 @@
 #Rules
 
 ## Game flow
+* A month is 4 turns.
 * The game starts with The Resistance taking the first turn. XCOM take any action during this turn, it's the only time they can. Advent takes the second turn.
 * A GM narrates the actions and assigns modifiers to actions.
 * Tactical missions involving XCOM could be played in a dev build of XCOM2 where we generate a mission according to our needs.
@@ -18,14 +19,15 @@
 **Number of actions per turn: 1 per region**
 
 ### Special Rules
-* **Well established:** Will generate strenght tokens at a rate of 15 per months. (would like to find a dynamic idea for that)
+* **Well established:** Will generate strenght tokens at a rate of 1 per months per region that are added to the global pool (would like to find a dynamic idea for that). 
+If the strenght level of Advent reaches 0 in a region, they are evicted by force! They may attempt to regain the region by using any amount of tokens from the global pool. Make a Strenght Roll against the one of The Resistance with the Strenght Level equal to the amount of tokens used. If it succeeds, place that amount of tokens on that region. Advent may not take an action next turn in this region. If it fails the tokens are lost.
 
 ### Actions
 * Taking actions against XCOM or The Resistance : First make a Response Level roll. If it succeeds, Advent may take a military action. Make a Strenght Level roll against The Resistance or XCOM and + or - certain modifiers for how hard the action is. If it succeeds, a mission will appear for XCOM to counter.
 
-* Spending points from global pool into Avatar facilities or local regions : Send as many points as you want into the Avatar facilities or local regions pools
+* Spending points from global pool into Avatar facilities or local regions : Send as many points as you want into the Avatar facilities or local regions pools. This does not cost an action!
 
-* {Possibly do some researches?}
+* {Possibly do some researches? This wouldn't cost an action?} 
 
 ## Avatar (Controlled by Advent)
 
