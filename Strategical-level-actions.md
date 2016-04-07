@@ -10,6 +10,7 @@
 * Incite revolts, rally the population, shape their opinion on Advent
 * Some kind of terrorist acts? Although i have a hard time seeing how this may help
 * Destroy soldiers creation facilities, mind control devices? and other big assets
+* Infiltrate operatives to gather intel or run other kinds of missions.
 
 ## Helping the Resistance (affecting their Strength level)
 * Give/Trade supplies and other resources
