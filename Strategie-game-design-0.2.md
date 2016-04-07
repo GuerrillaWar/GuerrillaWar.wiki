@@ -48,7 +48,6 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Intel action against Advent : Declare what type of Intel action you intend on taking in some way that Advent dosen't know it. Certain actions will only trigger with **Eyes and ears** when Advent acts. Make a Strenght Level roll with modifiers to determine the success rate.
 
 ## XCOM
-
 **Number of actions per turn: 2**
 ### Special rules
 * Can only talk to the resistance where the region is contacted [How do we make contact?]
