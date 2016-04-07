@@ -2,6 +2,7 @@
 * A board of the world divided in 15 regions. With a strenght and response level of 0.
 * Advent starts with 80 strenght tokens that can be divided among the regions or kept in a global pool.
 * The resistance starts with 20 strenght tokens that can be divided among the regions
+* {TODO: Add Regional Intel value}
 
 #Rules
 
@@ -35,14 +36,13 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Spend up to 2 Strenght tokens per facilities per months to progress the project by 1. The tokens had to be there for a whole month.
 
 ## The Resistance
-{TODO: define how The Resistance generates intel}
-**Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything. Maybe not with Eyes and ears**
+{Note to self : using strength token for The Resistance seems to make it too hard to succeed in anything. Maybe not with Eyes and ears}
 
 **Number of actions per turn: Guerrilla action 1 per region and 1 Intel action**
 
 ### Special Rules
 * **Eyes and ears:** All actions taken by Advent may be noticed by the resistance. For each action Advent takes, make a Strenght Level roll with modifiers (Mostly bonuses if they were actively infiltrating Advent) to determine the success rate. The success rate will be added to the Strenght Level of The Resistance against this action.
-* **Insider:** Generate Intel [XCOM_Operative_Support + Comm_tower + Strength_Level]
+* **Insider:** Generate regional Intel [XCOM_Operative_Support + Comm_tower + Strength_Level]  {TODO: Develop}
 
 ### Actions
 * Guerrilla action against Advent : First make a Strength Level roll with modifiers to dertermine the success rate. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
@@ -53,7 +53,7 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 **Number of actions per turn: 2**
 ### Special rules
 * Can only talk to the resistance where the region is contacted {How do we make contact?}
-* Earn intel from infiltrations, resistance {TODO} and mission objectives
+* Earn intel from infiltrations, resistance and mission objectives
 
 ### Actions
 * Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by [Operative Level * 0.5] per turn.
