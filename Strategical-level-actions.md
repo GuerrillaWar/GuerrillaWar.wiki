@@ -23,3 +23,4 @@
 * Take guerilla actions (Raid supplies, disrupt, divert attention(I love this one too)
 
 ## Other types of actions?
+* Buying special actions with intel
