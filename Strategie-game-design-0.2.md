@@ -1,7 +1,7 @@
 # Setup
 * A board of the world divided in 15 regions. With a strenght and response level of 0.
 * Advent starts with 80 strenght tokens that can be divided among the regions or kept in a global pool.
-* The resistance starts with 20 strenght tokens that can be divded among the regions
+* The resistance starts with 20 strenght tokens that can be divided among the regions
 
 #Rules
 
@@ -42,9 +42,10 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 
 ### Special Rules
 * **Eyes and ears:** All actions taken by Advent may be noticed by the resistance. For each action Advent takes, make a Strenght Level roll with modifiers (Mostly bonuses if they were actively infiltrating Advent) to determine the success rate. The success rate will be added to the Strenght Level of The Resistance against this action.
+* **Insider:** Generate Intel [XCOM_Operative_Support + Comm_tower + Strength_Level]
 
 ### Actions
-* Guerrilla action against Advent : First make a Strenght Level roll with modifiers to dertermine the success rate. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
+* Guerrilla action against Advent : First make a Strength Level roll with modifiers to dertermine the success rate. If it succeeds, the resistance get what it was looking for. If it didn't succeed, the resistance lose the used resources. This will increase the Response level of the region.
 
 * Intel action against Advent : Declare what type of Intel action you intend on taking in some way that Advent dosen't know it. Certain actions will only trigger with **Eyes and ears** when Advent acts. Make a Strenght Level roll with modifiers to determine the success rate.
 
