@@ -35,6 +35,7 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Spend up to 2 Strenght tokens per facilities per months to progress the project by 1. The tokens had to be there for a whole month.
 
 ## The Resistance
+{TODO: define how The Resistance generates intel}
 **Note to self : using strenght token for The Resistance seems to make it too hard to succeed in anything. Maybe not with Eyes and ears**
 
 **Number of actions per turn: Guerrilla action 1 per region and 1 Intel action**
@@ -50,13 +51,15 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 ## XCOM
 **Number of actions per turn: 2**
 ### Special rules
-* Can only talk to the resistance where the region is contacted [How do we make contact?]
+* Can only talk to the resistance where the region is contacted {How do we make contact?}
+* Earn intel from infiltrations, resistance {TODO} and mission objectives
 
 ### Actions
-* Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by (Operative Level * 0.5) per turn.
-* Guerrilla action : Advent Strength for the mission is equal to (Advent Strength * mission_importance_modifier(0 to 1) + Response Level and can't exceeds the Strength Level. The outcome will be decided by a Tactical mission.
-* [How does XCOM earn and spend Intel?]
-* May send operatives undercover to gather intel, serve as a canary, etc ...
+* Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by [Operative Level * 0.5] per turn.
+* Guerrilla action : [Asset first needs to be located? How? Buy with Intel?] Advent Strength for the mission is equal to (Advent Strength * mission_importance_modifier[0 to 1] + Response Level and can't exceeds the Strength Level. The outcome will be decided by a Tactical mission.
+* Infiltrating an operative : An infiltrated Operative will generate Intel at a rate of: [Operative Level] and will always notice you of any Advent activity or research in the region {Find some kind of fomulea to determine if it is detected}.
+* Spend intel to get special bonuses {TODO To be defined like know all pods on the map, delay reinforcements for 3 days by 3 turn, ...}
+* Spend Intel to buy missions info (spawning missions on the map), takes 1 to 3 days for the mission to spawn
 
 ## Random Events
 For the next version
