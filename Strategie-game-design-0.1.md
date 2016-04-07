@@ -54,7 +54,8 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Can only talk to the resistance where the region is contacted [How do we make contact?]
 
 ### Actions
-* May send operatives to train The Resistance
+* Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by (Operative Level * 0.5) per turn.
+* Guerrilla action : Advent Strength for the mission is equal to (Advent Strength * mission_importance_modifier(0 to 1) + Response Level and can't exceeds the Strength Level. The outcome will be decided by a Tactical mission.
+* [How does XCOM earn and spend Intel?]
 * May send operatives undercover to gather intel, serve as a canary, etc ...
 * May make only one of the following actions at a time : Scan for intel, Take a Guerrilla Action
-* Taking a Guerrilla action will always increase the Response Level of the region where the action takes place
