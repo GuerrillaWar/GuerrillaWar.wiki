@@ -58,4 +58,6 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Guerrilla action : Advent Strength for the mission is equal to (Advent Strength * mission_importance_modifier(0 to 1) + Response Level and can't exceeds the Strength Level. The outcome will be decided by a Tactical mission.
 * [How does XCOM earn and spend Intel?]
 * May send operatives undercover to gather intel, serve as a canary, etc ...
-* May make only one of the following actions at a time : Scan for intel, Take a Guerrilla Action
+
+## Random Events
+For the next version
