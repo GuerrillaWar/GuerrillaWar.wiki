@@ -57,7 +57,7 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 ### Actions
 * Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by [Operative Level * 0.5] per turn.
 * Guerrilla action : [Asset first needs to be located? How? Buy with Intel?] Advent Strength for the mission is equal to (Advent Strength * mission_importance_modifier[0 to 1] + Response Level and can't exceeds the Strength Level. The outcome will be decided by a Tactical mission.
-* Infiltrating an operative : An infiltrated Operative will generate Intel at a rate of: [Operative Level] and will always notice you of any Advent activity or research in the region {Find some kind of fomulea to determine if it is detected}.
+* Infiltrating an operative : An infiltrated Operative will generate Intel at a rate of: [Operative Level] per turn and will always notify you of any Advent activities or researches in the region {Find some kind of fomulea to determine if it is detected with Agent Level and Time_Spent_Infiltrated}.
 * Spend intel to get special bonuses {TODO To be defined like know all pods on the map, delay reinforcements for 3 days by 3 turn, ...}
 * Spend Intel to buy missions info (spawning missions on the map), takes 1 to 3 days for the mission to spawn
 
