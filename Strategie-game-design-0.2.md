@@ -65,6 +65,3 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Spend Intel to buy missions info (spawning missions on the map), takes 1 to 3 days for the mission to spawn
 * Spend Supplies to build comm tower {Mostly there because vanilla has that, could do away in favor of the Strength Level}
 * {TODO: Define how you make contact with resistance}
-
-## Random Events
-For the next version
