@@ -2,7 +2,6 @@
 * A board of the world divided in 15 regions. With a strenght and response level of 0.
 * Advent starts with 80 strenght tokens that can be divided among the regions or kept in a global pool.
 * The resistance starts with 20 strenght tokens that can be divided among the regions
-* {TODO: Add Regional Intel value}
 
 #Rules
 
@@ -13,7 +12,11 @@
 * Tactical missions involving XCOM could be played in a dev build of XCOM2 where we generate a mission according to our needs.
 
 ## General
-* When a roll is made, use the designed stat and roll a dice. Stat + Modifier - Dice_Result = success rate.
+* **Dice rolls:** Use the designed stat and roll a dice. Stat + Modifier - Dice_Result = success rate.
+* **Intel:** * Earn intel from infiltrations, the Resistance and mission objectives. Use it to buy leads on targets and special power-ups
+* **Strength Level:** Represent the strength of a faction in a region. If it reaches 0 this factions is destroyed in that region.
+* **Response Level:** Represent how active and eager to fight Advent is.
+* **Region:** Smallest division on the world map.
 
 ## Advent
 
@@ -53,7 +56,6 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 **Number of actions per turn: 2**
 ### Special rules
 * Can only talk to the resistance where the region is contacted {How do we make contact?}
-* Earn intel from infiltrations, resistance and mission objectives
 
 ### Actions
 * Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by [Operative Level * 0.5] per turn.
@@ -61,6 +63,8 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Infiltrating an operative : An infiltrated Operative will generate Intel at a rate of: [Operative Level] per turn and will always notify you of any Advent activities or researches in the region {Find some kind of fomulea to determine if it is detected with Agent Level and Time_Spent_Infiltrated}.
 * Spend intel to get special bonuses {TODO To be defined like know all pods on the map, delay reinforcements for 3 days by 3 turn, ...}
 * Spend Intel to buy missions info (spawning missions on the map), takes 1 to 3 days for the mission to spawn
+* Spend Supplies to build comm tower {Mostly there because vanilla has that, could do away in favor of the Strength Level}
+* {TODO: Define how you make contact with resistance}
 
 ## Random Events
 For the next version
