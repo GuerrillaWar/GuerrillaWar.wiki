@@ -55,7 +55,7 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 ## XCOM
 **Number of actions per turn: 2**
 ### Special rules
-* Can only talk to the resistance where the region is contacted {How do we make contact?}
+* Can only take actions in a region where the resistance has been contacted.
 
 ### Actions
 * Send support to The Resistance : Send an operative to support The Resistance. This operative will increase the Strength Level of this by [Operative Level * 0.5] per turn.
@@ -64,4 +64,4 @@ If the strenght level of Advent reaches 0 in a region, they are evicted by force
 * Spend intel to get special bonuses {TODO To be defined like know all pods on the map, delay reinforcements for 3 days by 3 turn, ...}
 * Spend Intel to buy missions info (spawning missions on the map), takes 1 to 3 days for the mission to spawn
 * Spend Supplies to build comm tower {Mostly there because vanilla has that, could do away in favor of the Strength Level}
-* {TODO: Define how you make contact with resistance}
+* Making contact with The Resistance : Pay 70 Intel and substract 20 Intel to the cost for each contacted adjacent region. 
