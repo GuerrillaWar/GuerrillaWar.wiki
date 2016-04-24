@@ -148,12 +148,12 @@ Standard ADVENT Garrison Forces would be of lower quality than XCOM, but special
 
 To start off the basics could be reached with:
 
-ADVENT Infantry (same/similar to ADVENT Trooper)
-ADVENT Sniper
-ADVENT CQB (shotgun or SMG)
-ADVENT Heavy Infantry (Auto Cannon)
-ADVENT Demolitions (Grenade or Rocket Launcher)
-ADVENT Field Officer (Advent Captain, Commanding Abilities)
+- ADVENT Infantry (same/similar to ADVENT Trooper)
+- ADVENT Sniper
+- ADVENT CQB (shotgun or SMG)
+- ADVENT Heavy Infantry (Auto Cannon)
+- ADVENT Demolitions (Grenade or Rocket Launcher)
+- ADVENT Field Officer (Advent Captain, Commanding Abilities)
 
 ***
 
