@@ -1,3 +1,5 @@
+I tried to organize all actions with the end effector the player will see move. (Tokens, Levels, Supplies, ... )
+
 ## Stopping the Avatar Project
 * Destroy facilities
 * Destroy/steal information? Seems kind of impossible to steal information they wouldn't have a backup of
@@ -5,12 +7,12 @@
 * Destroy supplies in a facility or anything linked with Avatar.
 
 ## Stopping Advent (affecting their Readiness level)
-* Destroy/steal their supplies
 * Divert their attention (By XCOM or The Resistance)
-* Incite revolts, rally the population, shape their opinion on Advent
 * Some kind of terrorist acts? Although i have a hard time seeing how this may help
+
+## Stopping Advent (affecting their Strength and Readiness level)
+* Destroy/steal their supplies
 * Destroy soldiers creation facilities, mind control devices? and other big assets
-* Infiltrate operatives to gather intel or run other kinds of missions.
 
 ## Helping the Resistance (affecting their Strength level)
 * Give/Trade supplies and other resources
@@ -23,5 +25,19 @@
 * Be your eyes and ears (Could be a passive)
 * Take guerilla actions (Raid supplies, disrupt, divert attention(I love this one too)
 
+## gaining supplies
+* steal from Advent
+* trade with the Resistance
+
+## gaining intel
+* infiltrate operatives inside Advent (similar to how Enemy Within did it)
+* passively through the resistance
+* scanning?
+
+## gaining staff
+* steal staff members from Advent
+* recruit in the resistance's ranks
+
 ## Other types of actions?
-* Buying special actions with intel
+* Buying special actions/bonuses with intel
+* Incite revolts, rally the population, shape their opinion on Advent
