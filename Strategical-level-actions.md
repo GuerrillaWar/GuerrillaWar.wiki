@@ -33,11 +33,13 @@ I tried to organize all actions with the end effector the player will see move. 
 * steal staff members from Advent
 * recruit in the resistance's ranks
 
-## The Resistance can or can be asked to ... (depends on their strength)
+## Unorganized
+
+### The Resistance can or can be asked to ... (depends on their strength)
 * Give/Trade supplies and other resources
 * Be your eyes and ears (Could be a passive)
 * Take guerrilla actions (Raid supplies, disrupt, divert attention, ...)
 
-## Other types of actions?
+### Other types of actions?
 * Buying special actions/bonuses with intel
 * Incite revolts, rally the population, shape their opinion on Advent
