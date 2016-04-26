@@ -17,13 +17,8 @@ I tried to organize all actions with the end effector the player will see move. 
 ## Helping the Resistance (affecting their Strength level)
 * Give/Trade supplies and other resources
 * Train them by leaving your operatives on teaching duty (Really love that idea! Soldiers now become a new kind of currency)
-* Run missions that helps them specificaly
+* Run missions that helps them specifically
 * Defend them
-
-## The Resistance can or can be asked to ... (depends on their strength)
-* Give/Trade supplies and other resources
-* Be your eyes and ears (Could be a passive)
-* Take guerilla actions (Raid supplies, disrupt, divert attention(I love this one too)
 
 ## gaining supplies
 * steal from Advent
@@ -37,6 +32,11 @@ I tried to organize all actions with the end effector the player will see move. 
 ## gaining staff
 * steal staff members from Advent
 * recruit in the resistance's ranks
+
+## The Resistance can or can be asked to ... (depends on their strength)
+* Give/Trade supplies and other resources
+* Be your eyes and ears (Could be a passive)
+* Take guerrilla actions (Raid supplies, disrupt, divert attention, ...)
 
 ## Other types of actions?
 * Buying special actions/bonuses with intel
